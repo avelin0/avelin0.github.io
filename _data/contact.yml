@@ -2,11 +2,9 @@
 - type: github
   icon: "fab fa-github"
 
-# Fill with your Mastodon account page, rel="me" will be applied for verification
 - type: linkedin
-   icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
-   url:  'https://www.linkedin.com/in/bruno-avelino-564282112/'                  # Fill with your Linkedin homepage
-
+  icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
+  url: 'https://www.linkedin.com/in/bruno-avelino-564282112/'
 
 - type: email
   icon: "fas fa-envelope"
@@ -14,20 +12,20 @@
 
 
 # - type: twitter
-#  icon: "fa-brands fa-x-twitter"
+#   icon: "fa-brands fa-x-twitter"
 
 
-#- type: rss
-#  icon: "fas fa-rss"
-#  noblank: true
+# - type: rss
+#   icon: "fas fa-rss"
+#   noblank: true
   
 # Uncomment and complete the url below to enable more contact options
 #
 # - type: mastodon
 #   icon: 'fab fa-mastodon'   # icons powered by <https://fontawesome.com/>
-#   url:  ''   
+#   url: ''   
 
 
 # - type: stack-overflow
 #   icon: 'fab fa-stack-overflow'
-#   url:  ''                  # Fill with your stackoverflow homepage
+#   url: ''                  # Fill with your stackoverflow homepage
