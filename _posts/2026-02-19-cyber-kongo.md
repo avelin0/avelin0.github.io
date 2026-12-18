@@ -1,5 +1,15 @@
 # Resumo dos Desafios CTF - Exercício Cyber Kongo
 
+---
+title: "Cyber Kongo 2026"
+date: 2026-12-18 10:00:00 -0300
+categories: [Exercícios Cibernéticos, Write-ups]
+tags: [oscthreat hunting]
+image:
+  path: assets/images/SCR-20261218-buvg.jpeg
+  alt: Cyber Kongo 2026
+---
+
 <center> <img width="335" height="407" alt="image" src="https://github.com/user-attachments/assets/ff710168-280f-4dad-a77b-2212e0a8c8da" /> </center>
 
 
