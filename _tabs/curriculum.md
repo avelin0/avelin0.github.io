@@ -14,7 +14,7 @@ order: 1
 ### **Bruno Avelino**
 **Engenheiro da Computação | Cibersegurança, Inteligência Artificial, Engenharia de Software e Sistemas**
 📍 Brasília, Distrito Federal, Brasil
-📧 avel.bruno@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/bruno-avelino-564282112) | 💻 [GitHub: avelin0](https://github.com/avelin0) | 🌐 [ORCID](https://orcid.org/0000-0003-3256-679X) | 🌐 [Lattes](http://lattes.cnpq.br/7967319751804474)
+📧 avel.bruno@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/bruno-avelino-564282112) | 💻 [GitHub: avelin0](https://github.com/avelin0) | 🌐 [ORCID](https://orcid.org/0000-0003-3256-679X) | 🌐 [Lattes](https://lattes.cnpq.br/7967319751804474)
 
 ---
 
