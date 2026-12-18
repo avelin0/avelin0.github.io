@@ -5,102 +5,183 @@ icon: fas fa-file-alt
 order: 1
 ---
 
-<div class="no-print" style="margin-bottom: 1.5rem;">
-  <button onclick="window.print()" style="padding: 8px 16px; border: 1px solid #0056b3; background-color: #0056b3; color: #fff; border-radius: 6px; cursor: pointer; font-weight: 500;">
-    <i class="fas fa-print"></i> Imprimir / Salvar PDF
-  </button>
+<div class="cv-header">
+  <div class="cv-header-top">
+    <div>
+      <h2 class="cv-name">Bruno Avelino</h2>
+      <p class="cv-role">Engenheiro da Computação · Cibersegurança, IA, Engenharia de Software e Sistemas</p>
+      <p class="cv-meta">
+        <span><i class="fas fa-map-marker-alt"></i> Brasília, DF — Brasil</span>
+        <span>·</span>
+        <a href="mailto:avel.bruno@gmail.com"><i class="fas fa-envelope"></i> avel.bruno@gmail.com</a>
+      </p>
+    </div>
+    <div class="no-print">
+      <button onclick="window.print()" class="cv-print-btn">
+        <i class="fas fa-print"></i> Salvar em PDF
+      </button>
+    </div>
+  </div>
+
+  <div class="cv-links">
+    <a href="https://www.linkedin.com/in/bruno-avelino-564282112" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://github.com/avelin0" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://lattes.cnpq.br/7967319751804474" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Lattes</a>
+    <a href="https://orcid.org/0000-0003-3256-679X" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
+  </div>
+
+  <div class="cv-badges">
+    <span class="cv-badge">OSCP+</span>
+    <span class="cv-badge">CEH Practical</span>
+    <span class="cv-badge">M.Sc. ITA</span>
+    <span class="cv-badge">Eng. Computação IME</span>
+  </div>
 </div>
 
-### **Bruno Avelino**
-**Engenheiro da Computação | Cibersegurança, Inteligência Artificial, Engenharia de Software e Sistemas**
-📍 Brasília, Distrito Federal, Brasil
-📧 avel.bruno@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/bruno-avelino-564282112) | 💻 [GitHub: avelin0](https://github.com/avelin0) | 🌐 [ORCID](https://orcid.org/0000-0003-3256-679X) | 🌐 [Lattes](https://lattes.cnpq.br/7967319751804474)
+## Resumo
 
----
+Engenheiro da Computação com atuação em Cibersegurança, Engenharia de Software e Sistemas e Inteligência Computacional. Mestre pelo Instituto Tecnológico de Aeronáutica (ITA), com pesquisa em otimização de roteamento de drones e modelagem híbrida de espaço aéreo. Atua em projetos estratégicos de defesa, liderando iniciativas de segurança cibernética, simulação computacional e arquitetura de sistemas.
 
-#### **Resumo Profissional**
-Engenheiro da Computação com experiência em Cibersegurança, Engenharia de Software e Sistemas, Inteligência Artificial (Inteligência Computacional). Possui mestrado pelo Instituto Tecnológico de Aeronáutica (ITA), com foco em otimização de rotamento de drones e Engenharia de Sistemas. Atuação em Projetos de Software de Defesa, liderando projetos de Segurança Cibernética, Simulação Computacional, Arquiteturas de Sistemas.
+## Escritos, Publicações & Projetos
 
----
+* **Artigo Científico (Springer Nature):** *"A hybrid airspace model for utilizing drones in logistics operations"* — publicado na revista *Soft Computing* (2026).
+* **Dissertação de Mestrado (ITA):** *"A Hybrid Airspace Modeling for Using Drones in Logistics Operations"* (2024).
+* **Notas e Artigos no Blog:** Explore meus textos técnicos, anotações de laboratório e estudos em [Categorias](/categories/) e [Tags](/tags/).
+* **Open Source:** Contribuições em repositórios Java (*SEGSEG*) e Swift (*povirtual*) no [GitHub](https://github.com/avelin0).
 
-#### **Principais Competências**
--   **Cibersegurança:** Arquitetura de Segurança, Simulação de Exercícios Cibernéticos, Resposta a Incidentes, Caça a Ameaças (*Threat Hunting*), Análise Forense Digital e Operações CTF.
--   **Inteligência Artificial & Dados:** Otimização Computacional, Ciência de Dados em Metaheurísticas, Otimização Evolutiva e Algoritmos de Metaheurísticas.
--   **Engenharia de Software & Sistemas:** Engenharia de Sistemas Baseada em Modelos, Desenvolvimento C++/Python/Flutter/Java/Swift/Android, Integração de Realidade Virtual (VR) e Aumentada (AR) e Simulação Virtual.
+## Principais Competências
 
----
+* **Cibersegurança:** Segurança Ofensiva (Pentest, Red Team, Buffer Overflow, Web API Exploitation), Arquitetura de Segurança, Resposta a Incidentes, *Threat Hunting*, Análise Forense Digital e Simulação de Exercícios Cibernéticos.
+* **Inteligência Artificial & Dados:** Otimização Computacional, Ciência de Dados em Metaheurísticas, Otimização Evolutiva e Pesquisa Operacional.
+* **Engenharia de Software & Sistemas:** MBSE (Engenharia de Sistemas Baseada em Modelos), Python, C++, C#/.NET, Flutter/Dart, Java, Swift, Realidade Virtual/Aumentada e Simulação Virtual.
 
-#### **Experiência Profissional**
+## Experiência Profissional
 
-**Comando de Defesa Cibernética** | *Cyber Security Engineer*
-📅 *Janeiro de 2026 – Presente*
--   Atuação focada na engenharia de segurança cibernética, IA e Computação Quântica em nível estratégico e de pesquisa.
+### Comando de Defesa Cibernética (ComDCiber)
+*Cyber Security Engineer · Janeiro de 2026 – Presente · Brasília, DF*
+* Engenharia de segurança cibernética, Inteligência Artificial e pesquisa aplicada em nível estratégico.
 
-**Centro de Desenvolvimento de Sistemas (CDS)** | *Engenheiro de Software*
-📅 *Setembro de 2024 – Janeiro de 2026* | 📍 *Brasília, Brasil*
--   Atuação na área de engenharia de Software e Sistemas Aplicado ao Simulador Simaf 2 e Sis-Astros.
+### Centro de Desenvolvimento de Sistemas (CDS)
+*Engenheiro de Software · Setembro de 2024 – Janeiro de 2026 · Brasília, DF*
+* Engenharia de software e sistemas aplicada aos simuladores **SIMAF 2** e **SIS-ASTROS**.
 
-**Exército Brasileiro** | *Network Security Engineer*
-📅 *Fevereiro de 2020 – Janeiro de 2022* | 📍 *Paraná, Brasil*
--   Desenvolvimento de atividades ligadas à Segurança de Redes, Pentest de Aplicações Web, Análise Forense, SIEM ELK, no âmbito do 11º Centro de Telemática.
+### 11º Centro de Telemática (11º CT) — Exército Brasileiro
+*Network Security Engineer · Fevereiro de 2020 – Janeiro de 2022 · Paraná*
+* Segurança de redes, testes de invasão em aplicações web, análise forense digital e implantação de SIEM (ELK).
 
-**Centro de Instrução de Aviação do Exército (CIAvEx)** | *Chefe da Seção de Ensino Assistido por Computador (SEAC)*
-📅 *Fevereiro de 2018 – Fevereiro de 2020* | 📍 *Taubaté, Brasil*
--   Liderou a produção de ferramentas de ensino utilizando tecnologias avançadas, como Realidade Virtual e Realidade Aumentada.
--   Empregou a simulação virtual no treinamento de pilotos de helicóptero, modelando problemas militares táticos para mitigação de riscos e resolução de problemas sob comando.
+### Centro de Instrução de Aviação do Exército (CIAvEx)
+*Chefe da Seção de Ensino Assistido por Computador (SEAC) · Fevereiro de 2018 – Fevereiro de 2020 · Taubaté, SP*
+* Liderou o desenvolvimento de ferramentas de ensino com Realidade Virtual e Realidade Aumentada.
+* Aplicou simulação virtual no treinamento de pilotos de helicóptero para mitigação de riscos táticos.
 
-[Eyllo](https://www.eyllo.com.br/eyllo-produtos.html) | *Estagiário de Engenharia de Software*
-📅 *Outubro de 2016 – Dezembro de 2016*
--   Desenvolveu novas funcionalidades para o Projeto Vista em dispositivos Epson BT-200, integrando detecção de texto (IA/Visão Computacional), leitura de QRCode e captura de fotos.
+### Experiências Anteriores
+* **[Eyllo](https://www.eyllo.com.br/eyllo-produtos.html)** · *Estagiário de Engenharia de Software (Out – Dez/2016)* — Projeto Vista (Epson BT-200) com detecção de texto (visão computacional), leitura de QR Code e captura de imagem.
+* **CTEx** · *Estagiário de Engenharia de Software (Set/2016 · Rio de Janeiro, RJ)* — Desenvolvimento Java no projeto RDS (leitura de coordenadas GPS e conversão para UTM).
 
-**CTEx** | *Estagiário de Engenharia de Software*
-📅 *Setembro de 2016* | 📍 *Rio de Janeiro, Brasil*
--   Programação Java no projeto RDS, implementando leitura de coordenadas GPS e conversão de unidades para o sistema UTM.
+## Formação Acadêmica
 
----
+* **Instituto Tecnológico de Aeronáutica (ITA)** — *Mestrado (M.Sc.) em Infraestrutura Aeronáutica* (2022 – 2024)
+  * Foco em Inteligência Computacional e Engenharia de Sistemas. Destaque em MBSE (9.5), Ciência de Dados em Metaheurísticas (9.5), Metaheurísticas em Otimização Combinatória (10) e Otimização Evolutiva (Conceito A).
+* **Instituto Militar de Engenharia (IME)** — *Bacharelado em Engenharia de Computação* (2014 – 2017)
+* **Academia Militar das Agulhas Negras (AMAN)** — *Bacharelado em Ciências Militares (Engenharia)* (2007 – 2010)
 
-#### **Formação Acadêmica**
+## Certificações & Cursos
 
-**Instituto Tecnológico de Aeronáutica (ITA)**
-🎓 *Mestrado (MSc) em Infraestrutura Aeronáutica*
-📅 *Janeiro de 2022 – Março de 2024*
--   **Foco:** Inteligência Computacional e Engenharia de Sistemas.
--   **Dissertação:** *"A Hybrid Airspace Modeling for Using Drones in Logistics Operations"* (Modelagem Híbrida de Espaço Aéreo para Uso de Drones em Operações Logísticas).
--   **Disciplinas de Destaque:** Engenharia de Sistemas Baseada em Modelos (Nota: 9.5), Ciência de Dados em Metaheurísticas (Nota: 9.5), Metaheurísticas em Otimização Combinatória (Nota: 10) e Otimização Evolutiva (Conceito A).
+* **Certificações Ofensivas:** OSCP+ (Offensive Security), CEH Practical (EC-Council).
+* **Cursos Técnicos:** C++ Essentials 1 & 2 (Cisco), Python Essentials 1 & 2 (Cisco), Desenvolvimento de Exploits (Buffer Overflow Windows/Linux), Web API Exploitation, Digital Forensics, Mastering ARKit for iOS.
+* **Exercícios Cibernéticos:** Participação e resolução no exercício *"Cyber Kongo"*.
 
-**Instituto Militar de Engenharia (IME)**
-🎓 *Bacharelado em Engenharia de Computação*
-📅 *2014 – 2017*
+## Idiomas
 
-**Academia Militar das Agulhas Negras (AMAN)**
-🎓 *Bacharelado em Ciências Militares (Engenharia)*
-📅 *2007 – 2010*
-
----
-
-#### **Certificações, Cursos e Projetos**
-
--   **Segurança Ofensiva e Forense:** Desenvolvimento de Exploits (Buffer Overflow Windows e Linux), Web API Exploitation, Digital Forensics.
--   **Desenvolvimento de Software:** C++ Essential 1 e 2 (Intermediate Level), Python 1, Mastering ARKit for iOS.
--   **Projetos GitHub:** Contribuições em repositórios de Java (*SEGSEG*) e Swift (*povirtual*).
--   **Exercícios Cibernéticos:** Participação e resolução no Exercício "Cyber Kongo"
-
----
-
-#### **Idiomas**
--   **Português:** Nativo ou Bilíngue
--   **Inglês:** Proficiência Profissional (Professional Working)
--   **Espanhol:** Proficiência Profissional (Professional Working)
--   **Francês:** Proficiência Profissional (Professional Working)
+* **Português:** Nativo
+* **Inglês:** Proficiência profissional
+* **Espanhol:** Proficiência profissional
+* **Francês:** Proficiência profissional
 
 <style>
+.cv-header {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  border-radius: 10px;
+  background: var(--card-bg, rgba(128, 128, 128, 0.04));
+  margin-bottom: 2rem;
+}
+
+.cv-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cv-name {
+  margin: 0 !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: 1.75rem;
+}
+
+.cv-role {
+  margin: 0.25rem 0 0.5rem;
+  color: var(--text-muted-color, #6c757d);
+  font-weight: 500;
+}
+
+.cv-meta {
+  margin: 0;
+  font-size: 0.9rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  color: var(--text-muted-color, #6c757d);
+}
+
+.cv-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.cv-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.cv-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  background: var(--btn-bg, transparent);
+}
+
+.cv-print-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--link-color, #0056b3);
+  background: transparent;
+  color: var(--link-color, #0056b3);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.cv-print-btn:hover {
+  background: var(--link-color, #0056b3);
+  color: #fff;
+}
+
 @media print {
-  /* Esconde barra lateral, cabeçalho, rodapé, painel direito e o botão */
   #sidebar, #topbar-wrapper, #panel-wrapper, footer, .no-print, #back-to-top {
     display: none !important;
   }
 
-  /* Faz o conteúdo ocupar a largura total da folha */
   #main-wrapper {
     margin-left: 0 !important;
     padding: 0 !important;
@@ -112,13 +193,19 @@ Engenheiro da Computação com experiência em Cibersegurança, Engenharia de So
     padding: 0 !important;
   }
 
-  /* Garante fundo branco e texto preto legível */
+  .cv-header {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    border-radius: 0;
+    padding: 0 0 1rem 0;
+    background: none;
+  }
+
   body, html {
     background: #fff !important;
     color: #000 !important;
   }
 
-  /* Evita quebra de títulos no final da página */
   h1, h2, h3, h4 {
     break-after: avoid;
   }
