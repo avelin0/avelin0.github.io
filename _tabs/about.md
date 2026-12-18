@@ -2,7 +2,7 @@
 layout: page
 title: Currículo
 icon: fas fa-file-alt
-order: 1
+order: 6
 ---
 
 <div class="cv-sheet">
